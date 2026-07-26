@@ -10,7 +10,7 @@ Although face detection is a common beginner project, building it from scratch h
 
 The application currently detects human faces and highlights them with a green bounding box using OpenCV's Haar Cascade classifier.
 
-## Features
+## Features 
 
 * Detects faces in images or webcam feed
 * Highlights detected faces with green bounding boxes
